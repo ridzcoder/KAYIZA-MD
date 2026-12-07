@@ -1,121 +1,84 @@
-
-
 <p align="center">
-  <h1 align="center" style="font-family: 'Orbitron', sans-serif; text-shadow: 0 0 10px #00ffff, 0 0 20px #0088ff;">PRIME RIDZ</h1>
+  <h1 align="center" style="font-family: 'Orbitron', sans-serif; color:#FF0000; text-shadow: 0 0 10px #FF0000, 0 0 20px #990000;">KAYIZA MD</h1>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=25&duration=4000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=ULTIMATE+WHATSAPP+BOT;MULTI-DEVICE+SUPPORT;POWERED+BY+BAILEYS;FAST++SECURE++RELIABLE" alt="Animated Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=25&duration=4000&pause=1000&color=FF0000&center=true&vCenter=true&width=500&lines=ULTIMATE+WHATSAPP+BOT;MULTI-DEVICE+SUPPORT;POWERED+BY+BAILEYS;FAST++SECURE++RELIABLE" alt="Animated Typing SVG" />
 </p>
 
 <div align="center">
-  <a href="https://github.com/Ridzcoder/followers"><img title="Followers" src="https://img.shields.io/github/followers/Ridzcoder?color=00ffff&style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/Ridzcoder/PRIME-RIDZ/stargazers/"><img title="Stars" src="https://img.shields.io/github/stars/Ridzcoder/PRIME-RIDZ?color=00ffff&style=for-the-badge&logo=reverbnation&logoColor=white"></a>
-  <a href="https://github.com/Ridzcoder/PRIME-RIDZ/network/members"><img title="Forks" src="https://img.shields.io/github/forks/Ridzcoder/PRIME-RIDZ?color=00ffff&style=for-the-badge&logo=git&logoColor=white"></a>
-  <a href="https://github.com/Ridzcoder/PRIME-RIDZ/"><img title="Size" src="https://img.shields.io/github/repo-size/Ridzcoder/PRIME-RIDZ?style=for-the-badge&color=00ffaa&logo=docusign&logoColor=white"></a>
-  <a href="https://github.com/Ridzcoder/PRIME-RIDZ/graphs/commit-activity"><img height="28" src="https://img.shields.io/badge/Maintained%3F-yes-green.svg?style=for-the-badge&logo=gitpod&logoColor=white"></a>
+  <a href="https://github.com/Ridzcoder/followers"><img title="Followers" src="https://img.shields.io/github/followers/Ridzcoder?color=FF0000&labelColor=000000&style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/Ridzcoder/KAYIZA-MD/stargazers/"><img title="Stars" src="https://img.shields.io/github/stars/Ridzcoder/KAYIZA-MD?color=FF0000&labelColor=000000&style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/Ridzcoder/KAYIZA-MD/network/members"><img title="Forks" src="https://img.shields.io/github/forks/Ridzcoder/KAYIZA-MD?color=FF0000&labelColor=000000&style=for-the-badge&logo=git&logoColor=white"></a>
+  <a href="https://github.com/Ridzcoder/KAYIZA-MD/"><img title="Size" src="https://img.shields.io/github/repo-size/Ridzcoder/KAYIZA-MD?style=for-the-badge&color=FFFFFF&labelColor=000000&logo=docusign&logoColor=FF0000"></a>
+  <a href="https://github.com/Ridzcoder/KAYIZA-MD/graphs/commit-activity"><img height="28" src="https://img.shields.io/badge/Maintained%3F-yes-FF0000?style=for-the-badge&labelColor=000000&logo=gitpod&logoColor=white"></a>
 </div>
 
-<p align="center"> 
-
-<!-- ✨ HOLOGRAPHIC ANIMATED HEADER -->
-<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
-<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
-
-```
-DON'T FORGET TO FORK 🍴 & STAR 🌟 OUR REPO🫠
-```
----
-
-> **CURRENT BOT VERSION ➜ `3.0.1 BETA ⚡`**
----
-
-<a><img src='https://files.catbox.moe/oyadfh.png'/></a>
-
-<!-- ⚡ TYPING EFFECT -->
 <p align="center">
-<a href="https://github.com/RIDZCODER">
-<img src="http://readme-typing-svg.herokuapp.com?color=00FFFF&center=true&vCenter=true&width=550&lines=🚀+Multi-Functional+WhatsApp+Bot;🎯+Next-Gen+Automation+For+WhatsApp;💎+By+Ridz+Coder" alt="Typing Animation">
+  <img src='https://i.imgur.com/LyHic3i.gif'/>
+</p>
+
+
+> **CURRENT BOT VERSION ➜ `2.0.0`**
+
+<a><img src='https://files.catbox.moe/rdls43.png'/></a>
+
+<p align="center">
+<a href="https://github.com/Ridzcoder">
+<img src="http://readme-typing-svg.herokuapp.com?color=FF0000&center=true&vCenter=true&width=550&lines=🚀+Multi-Functional+WhatsApp+Bot;🎯+Next-Gen+Automation+For+WhatsApp;💎+By+Ridz+Coder" alt="Typing Animation">
 </a>
 </p>
 
 ---
+
 ## 📡 DEPLOYMENT SITES
 
 <p align="center">
-Deploy <strong>PRIME-RIDZ</strong> on your preferred platform.
+Deploy <strong>KAYIZA MD</strong> on your preferred platform.
 </p>
 
 <p align="center">
-  <a href="https://heroku.com/deploy">
-    <img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white"/>
-  </a>
-  <a href="https://railway.app/new">
-    <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://render.com/deploy">
-    <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
-  </a>
-  <a href="https://app.koyeb.com/deploy">
-    <img src="https://img.shields.io/badge/Koyeb-121212?style=for-the-badge&logo=koyeb&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://replit.com/github">
-    <img src="https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white"/>
-  </a>
-  <a href="https://termux.dev/en/">
-    <img src="https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=linux&logoColor=white"/>
-  </a>
+  <a href="https://heroku.com/deploy"><img src="https://img.shields.io/badge/Heroku-FF0000?style=for-the-badge&logo=heroku&logoColor=white"/></a>
+  <a href="https://railway.app/new"><img src="https://img.shields.io/badge/Railway-000000?style=for-the-badge&logo=railway&logoColor=FF0000"/></a>
+  <a href="https://render.com/deploy"><img src="https://img.shields.io/badge/Render-FF0000?style=for-the-badge&logo=render&logoColor=white"/></a>
+  <a href="https://app.koyeb.com/deploy"><img src="https://img.shields.io/badge/Koyeb-000000?style=for-the-badge&logo=koyeb&logoColor=FF0000"/></a>
+  <a href="https://replit.com/github"><img src="https://img.shields.io/badge/Replit-FF0000?style=for-the-badge&logo=replit&logoColor=white"/></a>
+  <a href="https://termux.dev/en/"><img src="https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=linux&logoColor=FF0000"/></a>
 </p>
 
 ---
-<h2 align="center">📋 HOW TO DEPLOY ON PANELS</h2>
 
-<blockquote align="center">
-<strong>Follow these steps carefully for successful panel deployment</strong>
-</blockquote>
+## 📋 HOW TO DEPLOY ON PANELS
 
-<br/>
-
-<table align="center" border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 80%; background-color: #f8f9fa;">
+<table align="center" border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 80%; background-color: #000000;">
 <tr>
-<td style="padding: 15px; border-radius: 10px;">
-<ol style="font-size: 16px; line-height: 2;">
-<li><code style="background-color: #e1e4e8; padding: 3px 6px; border-radius: 4px;">Fork</code> the Repository.</li>
-<li>If already forked then <code style="background-color: #e1e4e8; padding: 3px 6px; border-radius: 4px;">sync</code> fork repository.</li>
-<li>Click on the green <code style="background-color: #e1e4e8; padding: 3px 6px; border-radius: 4px;">Code</code> button and click <code style="background-color: #e1e4e8; padding: 3px 6px; border-radius: 4px;">download as zip</code>.</li>
-<li><code style="background-color: #e1e4e8; padding: 3px 6px; border-radius: 4px;">Upload</code> the script zip file to your <code style="background-color: #e1e4e8; padding: 3px 6px; border-radius: 4px;">panel</code>.</li>
-<li><code style="background-color: #e1e4e8; padding: 3px 6px; border-radius: 4px;">Unarchive</code> the uploaded zip file.</li>
-<li>Open the <code style="background-color: #e1e4e8; padding: 3px 6px; border-radius: 4px;">unarchived folder</code> and <code style="background-color: #e1e4e8; padding: 3px 6px; border-radius: 4px;">move</code> all files to container by typing (<code style="background-color: #e1e4e8; padding: 3px 6px; border-radius: 4px;">../</code>)</li>
-<li>Now go to <code style="background-color: #e1e4e8; padding: 3px 6px; border-radius: 4px;">console</code> and <code style="background-color: #e1e4e8; padding: 3px 6px; border-radius: 4px;">start</code> bot.</li>
-<li>Enter pair code in link devices in whatsapp.</li>
-<li><strong style="color: #28a745;">✓ Deployment successful!</strong></li>
-</ol>
+<td style="padding: 15px; border-radius: 10px; color:#FFFFFF;">
+
+1. `Fork` the Repository.
+2. If already forked then `sync` fork repository.
+3. Click **Code** → **Download as ZIP**.
+4. `Upload` the zip to your **panel**.
+5. `Unarchive` the uploaded zip.
+6. Move all files to container with `../`.
+7. Add your session Id to config.js 
+8. Go to **console** and `start` the bot.
+9. ✅ **Deployment successful!**
+
 </td>
 </tr>
 </table>
 
-<br/>
-
+<p align="center"><b>🎉 Congratulations! Your bot is now live.</b></p>
+<p align="center"><i>✨ Keep your bot updated regularly for the latest features and patches.</i></p>
 <p align="center">
-<img src="https://i.imgur.com/LyHic3i.gif" width="100%">
+<a href="https://pair.rclabs.name.ng" target="_blank">
+  <img src="https://img.shields.io/badge/GET_SESSION-ID-FF0000?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=000000" alt="get session id"/>
+</a>
 </p>
 
-<p align="center">
-<b>🎉 Congratulations! Your bot is now deployed on the panel</b>
-</p>
+---
 
-<hr>
-<p align="center"><i>✨ Keep your bot updated regularly to enjoy the latest features and patches.</i></p>
-  
-
-___
-## ✨ NEBULA MD FEATURES
+## ✨ KAYIZA MD FEATURES
 
 - 🤖 WhatsApp Multi-Device Support
 - 🔁 Anti-Delete (Text + Media)
@@ -131,59 +94,42 @@ ___
 
 ---
 
-<h2 align="center" style="color:#25D366; font-family:monospace; font-size:26px;">
-🪀 OFFICIAL SUPPORT CHANNEL
-</h2>
+<h2 align="center" style="color:#FF0000; font-family:monospace; font-size:26px;">🪀 OFFICIAL SUPPORT CHANNEL</h2>
 
-<div align="center" style="margin-top: 15px; margin-bottom: 15px; background:#0e0e0e; padding: 20px; border-radius: 12px; border: 2px solid #25D366; box-shadow: 0 0 15px #25D366; width: 95%;">
-
-<p style="color:#e0e0e0; font-size:14px; font-family:sans-serif;">
-📢 Get updates, fixes, and sneak peeks directly from the official channel.
-</p>
-
+<div align="center" style="background:#000000; padding: 20px; border-radius: 12px; border: 2px solid #FF0000; box-shadow: 0 0 15px #FF0000; width: 90%;">
+<p style="color:#FFFFFF; font-size:14px;">📢 Get updates, fixes, and sneak peeks directly from the official channel.</p>
 <a href="https://whatsapp.com/channel/0029VbBATdIJJhzOXep1c31K" target="_blank">
-  <img src="https://img.shields.io/badge/JOIN_CHANNEL-NOW-8A2BE2?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=111111" alt="Join WhatsApp Channel"/>
+  <img src="https://img.shields.io/badge/JOIN_CHANNEL-NOW-FF0000?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=000000" alt="Join WhatsApp Channel"/>
 </a>
-
 </div>
 
 ---
 
+<h2 align="center" style="color:#FF0000; font-family:monospace; font-size:26px;">🧠 DEVELOPER NOTICE</h2>
 
-
----
-
-<h2 align="center" style="color:#ff00ff; font-family:monospace; font-size:26px;">
-🧠 DEVELOPER NOTICE
-</h2>
-
-<div align="center" style="background:#0d0d0d; border:2px dashed #ff00ff; border-radius:12px; padding:20px; width:90%; box-shadow:0 0 15px #ff00ff;">
-
-<p style="color:#ffffff; font-size:15px; font-family:sans-serif;">
-🚫 This project is <strong>NOT FOR SALE</strong> and is provided for educational and personal use only.<br><br>
+<div align="center" style="background:#000000; border:2px dashed #FF0000; border-radius:12px; padding:20px; width:90%; box-shadow:0 0 15px #FF0000;">
+<p style="color:#FFFFFF; font-size:15px;">
+🚫 This project is <strong>NOT FOR SALE</strong> — for educational and personal use only.<br><br>
 📛 <strong>Do not use without giving proper credit</strong> to the original author.<br><br>
-🛑 Unauthorized selling, re-uploading, or branding as your own is strictly prohibited.
+🛑 Unauthorized selling, re-uploading, or rebranding is strictly prohibited.
 </p>
-
 </div>
 
 ---
 
-<h2 align="center" style="color:#ff00ff; font-family:monospace; font-size:26px;">
-🚫 DISCLAIMER
-</h2>
+<h2 align="center" style="color:#FF0000; font-family:monospace; font-size:26px;">🚫 DISCLAIMER</h2>
 
-
-<div align="center" style="background-color:#0f0f0f; border:2px solid #00ffff; border-radius:10px; padding:20px; box-shadow:0 0 10px #00ffff;">
-
-<h3 style="color:#00ffff; font-family:monospace;">📌 Read Carefully</h3>
-
-<p style="color:#ffffff; font-size:14px;">
+<div align="center" style="background-color:#000000; border:2px solid #FFFFFF; border-radius:10px; padding:20px; box-shadow:0 0 10px #FF0000;">
+<h3 style="color:#FF0000; font-family:monospace;">📌 Read Carefully</h3>
+<p style="color:#FFFFFF; font-size:14px;">
 This bot is <strong>not affiliated with WhatsApp Inc.</strong><br>
-Use at your own risk. We are <strong>not responsible</strong> for any misuse, abuse, or ban that results from improper use.<br>
-Inspired by the original work of <strong>Balleys</strong>, and enhanced by the community.
+Use at your own risk. We are <strong>not responsible</strong> for any misuse, abuse, or ban resulting from improper use.<br>
+Inspired by the original work of <strong>Baileys</strong>, enhanced by the community.
 </p>
-
 </div>
 
 ---
+
+<p align="center" style="color:#FF0000;">
+  <strong>ᴋᴀʏɪᴢᴀ ᴍᴅ ʙʀᴏᴜɢʜᴛ ᴛᴏ ʏᴏᴜ ʙʏ ʀɪᴅᴢ ᴄᴏᴅᴇʀ</strong>
+</p>
